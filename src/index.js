@@ -17,6 +17,8 @@ root.render(
         <Route path='/' element={<Home />} />
         <Route path='/shop' element={<Shop />} />
         <Route path='/contact_us' element={<Contact_Us />} />
+      
+      
       </Routes>
       <Footer />
     </BrowserRouter>
